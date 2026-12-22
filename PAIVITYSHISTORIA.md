@@ -4,6 +4,10 @@ Uusin versio on ylhäällä. Asennusohjeet ovat [etusivulla](README.md). Päivit
 samalla tavalla kuin ensiasennus: asenna uusi IPA vanhan päälle samalla Apple ID:llä, niin
 tietoja ei menetä. Lopeta ensin näytön tallennus ja aloita se päivityksen jälkeen uudelleen.
 
+## 0.11 (22.12.2026)
+
+- **Kiiski:** "KUSKI"-lukuvirhe tunnistetaan kiiskeksi.
+
 ## 0.10 (24.11.2026)
 
 - **Lajin korjaus:** jos sama kala luetaan ensin väärällä lajilla ja hetken päästä oikein,
