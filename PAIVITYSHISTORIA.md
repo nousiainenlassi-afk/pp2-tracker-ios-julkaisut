@@ -4,6 +4,14 @@ Uusin versio on ylhäällä. Asennusohjeet ovat [etusivulla](README.md). Päivit
 samalla tavalla kuin ensiasennus: asenna uusi IPA vanhan päälle samalla Apple ID:llä, niin
 tietoja ei menetä. Lopeta ensin näytön tallennus ja aloita se päivityksen jälkeen uudelleen.
 
+## 0.12 (24.12.2026)
+
+- **Kalapaikat:** uusi kohta sovelluksen etusivulla: mapit, syvyyskartat ja kalalajien ottialueet.
+- **Omat paikat:** avaa pelissä minimap reiällä näytön tallennuksen ollessa päällä, niin reiän
+  kalat merkitään kartalle. Palaa sovellukseen tallennuksen vielä ollessa päällä, jotta paikat haetaan.
+  Minimapin lukua ei ole vielä kokeiltu iPhonella, joten kerro, jos paikka ei tallennu.
+- Mapit ja karttakuvat © Procyon Products, käytetty luvalla.
+
 ## 0.11 (22.12.2026)
 
 - **Kiiski:** "KUSKI"-lukuvirhe tunnistetaan kiiskeksi.

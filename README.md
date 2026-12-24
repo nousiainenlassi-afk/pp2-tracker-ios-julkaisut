@@ -4,7 +4,7 @@
 
 Lataa tiedosto tietokoneelle ja asenna se alla olevien ohjeiden mukaan (vaihe 4). Ohjeet ovat tällä samalla sivulla.
 
-Uusin versio: **0.11** · [Päivityshistoria](PAIVITYSHISTORIA.md)
+Uusin versio: **0.12** · [Päivityshistoria](PAIVITYSHISTORIA.md)
 
 PP2 Tracker on iPhone-apuohjelma **Pro Pilkki 2** -peliin. Se katsoo pelin ruutua puhelimen
 näytön tallennuksella, tunnistaa nostetut kalat (laji ja paino), tunnistaa kisatyypin ja laskee
