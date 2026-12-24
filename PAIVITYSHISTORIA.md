@@ -4,6 +4,14 @@ Uusin versio on ylhäällä. Asennusohjeet ovat [etusivulla](README.md). Päivit
 samalla tavalla kuin ensiasennus: asenna uusi IPA vanhan päälle samalla Apple ID:llä, niin
 tietoja ei menetä. Lopeta ensin näytön tallennus ja aloita se päivityksen jälkeen uudelleen.
 
+## 0.13 (25.12.2026)
+
+- **Tulostaso:** rastita tulossivulla "Näytä tulostaso", niin näet, miten tuloksesi vertautuu järven
+  tavalliseen tasoon (keskitaso, hyvä ja kärkitaso). Sama väripalkki näkyy pienessä ikkunassa.
+  Järvi tunnistetaan latausruudusta tai minimapista, tai sen voi valita käsin. Luvut ovat Tulospalvelun
+  julkisista tuloksista, ja ≈ tarkoittaa arviota. Oletuksena pois päältä.
+  Ei ole vielä kokeiltu iPhonella.
+
 ## 0.12 (24.12.2026)
 
 - **Kalapaikat:** uusi kohta sovelluksen etusivulla: mapit, syvyyskartat ja kalalajien ottialueet.
