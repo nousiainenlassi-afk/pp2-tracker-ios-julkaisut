@@ -1,10 +1,10 @@
-# PP2 Tracker iPhonelle (testiversio)
+# PP2 Tracker iPhonelle
 
 ## [⬇ Lataa PP2Tracker.ipa](https://github.com/nousiainenlassi-afk/pp2-tracker-ios-julkaisut/releases/latest/download/PP2Tracker.ipa)
 
 Lataa tiedosto tietokoneelle ja asenna se alla olevien ohjeiden mukaan (vaihe 4). Ohjeet ovat tällä samalla sivulla.
 
-Uusin versio: **0.13** · [Päivityshistoria](PAIVITYSHISTORIA.md)
+Uusin versio: **1.0** · [Päivityshistoria](PAIVITYSHISTORIA.md)
 
 PP2 Tracker on iPhone-apuohjelma **Pro Pilkki 2** -peliin. Se katsoo pelin ruutua puhelimen
 näytön tallennuksella, tunnistaa nostetut kalat (laji ja paino), tunnistaa kisatyypin ja laskee
@@ -12,7 +12,7 @@ kisan pisteet pelin sääntöjen mukaan. Tulokset näkyvät sovelluksessa ja hal
 kelluvassa ikkunassa pelin päällä.
 
 > **Tärkeää:** tämä on epävirallinen harrastusprojekti eikä liity Pro Pilkki 2:n tekijöihin.
-> Ohjelma on testiversio, ja siinä voi olla virheitä. Kaikki toimii vain puhelimen sisällä:
+> Ohjelmassa voi olla virheitä. Kaikki toimii vain puhelimen sisällä:
 > mitään ei lähetetä internetiin.
 
 ## Miksi asennus on näin vaivalloinen? (ei App Storessa)
@@ -98,12 +98,21 @@ Nyt ohjelman voi avata.
 5. **Katso tulokset** kahdella tavalla:
    - Avaa PP2 Tracker ja paina **Näytä tulokset**. Samalla sivulla voit valita kisatyypin ja
      järven käsin, jos automaattinen tunnistus on väärin. Käsin valittu voittaa automatiikan.
+     **Näytä tulostaso** vertaa tulostasi järven tavalliseen tasoon (keskitaso · hyvä · kärki).
    - Paina sivulla **Pieni ikkuna**. Pelin päälle tulee pieni kelluva ikkuna, jossa näkyvät pisteet,
-     kappaleet ja paino sekä viimeisin kala. Ikkunan voi vetää puhelimen reunaan piiloon ja
+     kappaleet ja paino, viimeisin kala sekä tulostaso. Ikkunan voi vetää puhelimen reunaan piiloon ja
      takaisin näkyviin. iOS päättää ikkunan koon, ja sen voi nipistää suuremmaksi tai pienemmäksi.
 6. Uusi kisa nollaa laskurin automaattisesti (latausruutu, kisatyypin vaihtuminen tai kellon
    hyppy). Voit nollata myös käsin sivulta.
 7. Kun lopetat, paina yläreunan punaista merkkiä ja valitse **Lopeta**.
+
+Kisan lopussa ohjelma vertaa punnituksen tuloslistan omaa (sinistä) riviä laskuriin ja näyttää
+pienessä ikkunassa, täsmäävätkö ne. Pidä tuloslista hetki näkyvissä.
+
+**Kalapaikat:** sovelluksen etusivulta löytyvät mapit, syvyyskartat ja ottialueet. Kun avaat pelissä
+minimapin reiällä, sen reiän kalat merkitään omiin paikkoihisi. Paikat siirtyvät Kalapaikkoihin, kun
+avaat sovelluksen näytön tallennuksen ollessa päällä. Ne säilyvät, kun asennat uuden IPA:n vanhan
+päälle, mutta häviävät, jos poistat sovelluksen.
 
 Vinkki: kisan tulokset säilyvät sivulla, vaikka tallennus katkeaisi.
 
