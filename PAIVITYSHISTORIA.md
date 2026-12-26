@@ -6,6 +6,8 @@ tietoja ei menetä. Lopeta ensin näytön tallennus ja aloita se päivityksen j�
 
 ## 1.0 (25.12.2026)
 
+- **Korjattu 26.12.2026 (versionumero sama):** Siika-Valkeisen tulostasot korjattu ja luvut päivitetty.
+  Jos latasit 1.0:n aiemmin, lataa IPA uudelleen ja asenna vanhan päälle.
 - **Pieni ikkuna päivittyy itsestään** pelin päällä (ennen se saattoi jäätyä). Siinä näkyvät myös
   tulostaso ja ilmoitus tallennetusta kalapaikasta.
 - **Punnituksen tarkistus:** kisan lopussa tuloslistaa verrataan laskuriin.
