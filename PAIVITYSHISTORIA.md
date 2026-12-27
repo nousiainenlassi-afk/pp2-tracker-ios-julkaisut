@@ -4,6 +4,12 @@ Uusin versio on ylhäällä. Asennusohjeet ovat [etusivulla](README.md). Päivit
 samalla tavalla kuin ensiasennus: asenna uusi IPA vanhan päälle samalla Apple ID:llä, niin
 tietoja ei menetä. Lopeta ensin näytön tallennus ja aloita se päivityksen jälkeen uudelleen.
 
+## 1.1 (27.12.2026)
+
+- **Tulostaso myös 1 tunnin kisalle.** Ennen tasoa ei näytetty tunnin kisoissa lainkaan. Taso on arvio, joka
+  lasketaan 30 minuutin kisojen tuloksista.
+- Mukana ovat myös 1.0:aan 26.–27.12. tehdyt tulostasojen tarkennukset.
+
 ## 1.0 (25.12.2026)
 
 - **Tulostasot tarkennettu 27.12.2026 (versionumero sama):** etenkin kappalekisojen tasoja on tarkennettu,
