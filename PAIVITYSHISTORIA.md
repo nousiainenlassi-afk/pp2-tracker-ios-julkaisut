@@ -6,7 +6,8 @@ tietoja ei menetä. Lopeta ensin näytön tallennus ja aloita se päivityksen j�
 
 ## 1.0 (25.12.2026)
 
-- **Korjattu 26.12.2026 (versionumero sama):** Siika-Valkeisen tulostasot korjattu ja luvut päivitetty.
+- **Tulostasot tarkennettu 27.12.2026 (versionumero sama):** etenkin kappalekisojen tasoja on tarkennettu,
+  ja taso näytetään vain kisatyypeille, jotka järvellä voi valita. Mukana on myös 26.12. tehty Siika-Valkeisen korjaus.
   Jos latasit 1.0:n aiemmin, lataa IPA uudelleen ja asenna vanhan päälle.
 - **Pieni ikkuna päivittyy itsestään** pelin päällä (ennen se saattoi jäätyä). Siinä näkyvät myös
   tulostaso ja ilmoitus tallennetusta kalapaikasta.
