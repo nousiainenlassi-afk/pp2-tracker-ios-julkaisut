@@ -4,7 +4,7 @@
 
 Lataa tiedosto tietokoneelle ja asenna se alla olevien ohjeiden mukaan (vaihe 4). Ohjeet ovat tällä samalla sivulla.
 
-Uusin versio: **1.1** · [Päivityshistoria](PAIVITYSHISTORIA.md)
+Uusin versio: **1.2** · [Päivityshistoria](PAIVITYSHISTORIA.md)
 
 PP2 Tracker on iPhone-apuohjelma **Pro Pilkki 2** -peliin. Se katsoo pelin ruutua puhelimen
 näytön tallennuksella, tunnistaa nostetut kalat (laji ja paino), tunnistaa kisatyypin ja laskee
@@ -124,7 +124,9 @@ Vinkki: kisan tulokset säilyvät sivulla, vaikka tallennus katkeaisi.
 - **Pieni ikkuna ei käynnisty:** paina nappia uudelleen. Ikkuna ei toimi, jos sivu ei ole auki
   tallennuksen aikana.
 - **Sovellus ei avaudu enää (7 päivää kulunut):** asenna se uudelleen vaiheesta 4. Mitään ei menetä.
-- **Tallennus katkeaa itsestään:** käynnistä tallennus uudelleen.
+- **Tallennus katkeaa itsestään** (esim. puhelu tai näytön lukitus): pienessä ikkunassa lukee "Tallennus
+  katkesi". Käynnistä tallennus uudelleen tunnin sisällä, niin sama kisa jatkuu. Katkon aikana nostettuja
+  kaloja laskuri ei näe. Jos laskurissa on vanhan kisan kaloja, paina sivulta **Nollaa**.
 - **Sideloadly ei löydä puhelinta:** lukitus auki, kaapeli uudelleen, Apple Devices asennettuna.
   Kokeile eri USB-porttia ja datakaapelia (pelkkä latauskaapeli ei riitä).
 

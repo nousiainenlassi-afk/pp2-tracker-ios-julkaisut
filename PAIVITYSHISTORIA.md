@@ -4,6 +4,13 @@ Uusin versio on ylhäällä. Asennusohjeet ovat [etusivulla](README.md). Päivit
 samalla tavalla kuin ensiasennus: asenna uusi IPA vanhan päälle samalla Apple ID:llä, niin
 tietoja ei menetä. Lopeta ensin näytön tallennus ja aloita se päivityksen jälkeen uudelleen.
 
+## 1.2 (31.12.2026)
+
+- **Kisa jatkuu katkon jälkeen.** Jos näytön tallennus loppuu kesken kisan (esim. puhelu tai näytön lukitus),
+  kalat palautuvat, kun käynnistät tallennuksen uudelleen tunnin sisällä. Uusi kisa nollaa laskurin kuten ennenkin.
+- **Pieni ikkuna kertoo katkosta:** ikkuna muuttuu punaiseksi ja siinä lukee "Tallennus katkesi".
+- Tulostasot päivitetty Tulospalvelun uusimmilla kisoilla.
+
 ## 1.1 (27.12.2026)
 
 - **Tulostaso myös 1 tunnin kisalle.** Ennen tasoa ei näytetty tunnin kisoissa lainkaan. Taso on arvio, joka
